@@ -1,0 +1,9 @@
+-- Scam Checker database schema placeholder (Neon Postgres)
+-- Planned tables from docs/PLAN.md (to be defined when implementing Feature 1):
+--   1. users
+--   2. phone_numbers
+--   3. phone_reports
+--   4. report_votes
+--   5. fraud_alerts
+--   6. search_logs
+--   7. scam_patterns
